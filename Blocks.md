@@ -1,5 +1,3 @@
-# Blocks
-
 ## Packed Slime Block
 A decoration block comes with 16 colors. Used for creating a Slime Golem.
 
